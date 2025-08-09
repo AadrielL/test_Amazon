@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Product Scraper</title>
+    
+  </head>
+  <body>
+    <div class="container">
+      <h1>Amazon Product Scraper</h1>
+      <p>Scrape product listings from the first page of Amazon search results.</p>
+      <div class="input-container">
+        <input type="text" id="keyword-input" placeholder="Enter a keyword (e.g., 'samsung phone')" />
+        <button id="scrape-button">Scrape Products</button>
+      </div>
+      <div id="loading" class="hidden">
+        <p>Scraping data... Please wait.</p>
+      </div>
+      <div id="results"></div>
+      <div id="error-message" class="hidden"></div>
+    </div>
+  <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
